@@ -1,2 +1,4 @@
 This is File A
 Added new functionality
+
+Fixed the bug
